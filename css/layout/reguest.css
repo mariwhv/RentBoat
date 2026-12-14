@@ -1,0 +1,128 @@
+.reguest {
+    padding-block: max( var(--space-xl), calc(var(--space-lg) + 2vw));
+    padding-inline: 0;
+    background-color: #EBE5D8;
+}
+.reguest__content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    padding: 40px;
+    background: var(--color-primary);
+    border: 1px solid var(--color-secondary);
+    border-radius: 16px;
+}
+.reguest h2 {
+    font-family: var(--font-family-title);
+    font-size: var(--font-size-xl);
+    font-weight: 400;
+    color: var(--color-white);
+}
+.reguest__form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    min-width: 0;
+    padding: 25px;
+    background: var(--color-form-bg);
+    border: 1px solid var(--color-secondary);
+    border-radius: 16px;
+}
+.reguest__form input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    background: transparent;
+    border: 1px solid var(--color-input-border);
+    border-radius: 10px;
+    color: white;
+    font-size: 15px;
+}
+.reguest__form input::placeholder {
+    color: var(--color-input-text);
+}
+.reguest__form input:focus-visible {
+    outline: 2px solid var(--color-secondary);
+    outline-offset: 2px;
+}
+.reguest__form input[type="email"]:invalid:not(:placeholder-shown) {
+    border: 2px solid var(--color-error, #d9534f);
+}
+.reguest__form button {
+    width: 100%;
+    padding: 15px;
+    background: var(--color-secondary);
+    color: white;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+.reguest__form button:hover {
+    background-color: var(--color-button-hover);
+}
+.reguest__intro {
+    grid-column: 1;
+}
+.reguest__intro h2 {
+    color: var(--color-white);
+    font-size: clamp(1.875rem, 3vw, 2.75rem);
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+.reguest__description {
+    color: #d9e1e8;
+    font-size: 15px;
+    line-height: 1.6;
+}
+.reguest__field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.reguest__label {
+    color: var(--color-white);
+    font-size: 14px;
+}
+.reguest__label::after {
+    content: " *";
+    color: var(--color-error);
+}
+@media (max-width: 768px) {
+    .reguest__content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 30px;
+    }
+    .reguest__intro,
+    .reguest__form {
+        grid-column: 1;
+        grid-row: auto;
+    }
+}
+@media (max-width: 480px) {
+    .reguest__content {
+        padding: 20px;
+    }
+    .reguest__form {
+        padding: 15px;
+    }
+}
+@media (max-width: 767px) {
+
+    .reguest__form {
+        gap: 20px;
+    }
+
+    .reguest__form input {
+        min-height: 44px;
+        font-size: 16px;
+    }
+
+    .reguest__form button {
+        width: 100%;
+        min-height: 44px;
+    }
+}
+

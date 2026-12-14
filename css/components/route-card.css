@@ -1,0 +1,43 @@
+.route-card {
+    width: 100%;
+    max-width: var(--route-card-width);
+    justify-self: center;
+    background-color: var(--color-primary);
+    border: 1px solid var(--color-secondary);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+.route-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.route-card__content {
+    padding: var(--space-sm);
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    gap: var(--space-xs);
+}
+.route-card h3 {
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-md);
+    font-weight: 500;
+    color: var(--color-white);
+}
+.route-card a {
+    color: var(--color-secondary);
+    font-family: var(--font-family-title);
+    font-size: var(--font-size-md);
+    text-align: right;
+    margin-top: auto;
+}
+@media (max-width: 1024px) {
+    .route-card {
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+    }
+}

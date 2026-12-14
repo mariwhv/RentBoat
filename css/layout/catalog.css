@@ -1,0 +1,30 @@
+.catalog {
+    padding: var(--space-2xl) 0;
+    background-color: var(--color-bg);
+}
+
+.catalog h2 {
+    font-family: var(--font-family-title);
+    font-size: var(--font-size-xl);
+    color: var(--color-primary);
+    margin-bottom: var(--space-lg);
+    text-align: left;
+}
+
+.catalog__list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-lg);
+}
+
+@media(max-width: 768px) {
+    .catalog__list {
+        grid-template-columns: repeat(2, minmax(0,1fr));
+    }
+}
+
+@media(max-width: 480px) {
+    .catalog__list {
+        grid-template-columns: 1fr;
+    }
+}

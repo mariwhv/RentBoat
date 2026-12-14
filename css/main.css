@@ -1,0 +1,24 @@
+@import url('base/normalize.css');
+@import url('base/variables.css');
+@import url('base/fonts.css');
+@import url('base/base.css');
+
+@import url('layout/container.css');
+@import url('layout/header.css');
+@import url('layout/hero.css');
+@import url('layout/catalog.css');
+@import url('layout/routes.css');
+@import url('layout/footer.css');
+@import url('layout/about.css');
+@import url('layout/style.css');
+@import url('layout/reguest.css');
+@import url('layout/yachts.css');
+@import url('layout/routes-page.css');
+@import url('layout/yacht-details.css');
+@import url('layout/about-page.css');
+@import url('layout/route-details.css');
+
+@import url('components/button.css');
+@import url('components/card.css');
+@import url('components/route-card.css');
+

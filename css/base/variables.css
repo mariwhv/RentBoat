@@ -1,0 +1,42 @@
+:root { 
+    --color-primary: #061a31;
+    --color-secondary: #b9955e;
+    --color-bg:#ebe5d8;
+    --color-white: #ffffff;
+    --color-text: #061a31;
+    --color-gray: #918c8b;
+    --color-error: #d9534f;
+    --color-form-bg: #0c233b;
+    --color-input-border: #687789;
+    --color-input-text: #d9e1e8;
+    --color-button-hover: #caa776;
+    --font-family-base: "Montserrat", sans-serif;
+    --font-family-title: "Playfair Display", serif;
+    --font-size-xs: 12px;
+    --font-size-sm: 14px;
+    --font-size-md: 16px;
+    --font-size-lg: 20px;
+    --font-size-xl: 32px;
+    --font-size-2xl: 48px;
+    --line-height-base: 1.5;
+    --line-height-title: 1.2;
+    --space-xs: 8px;
+    --space-sm: 16px;
+    --space-md: 24px;
+    --space-lg: 32px;
+    --space-xl: 48px;
+    --space-2xl: 64px;
+    --container-width: 1200px;
+    --container-padding: 16px;
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --color-border: #b9955e;
+    --route-card-width: 300px;
+    --card-shadow: 0 12px 26px rgba(6, 26, 49, 0.18);
+    --card-scale: 1.02;
+    --card-hover-shadow: 0 15px 30px rgba(6, 26, 49, 0.45);
+    --image-scale: 1.05;
+    --animation-speed: 0.2s;
+
+    }
