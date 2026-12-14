@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Большой круг по каналам — RentBoat</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="route-page">
+    <header class="header" id="top">
+        <div class="container header__container">
+            <a class="header__logo" href="index.html">
+                <img src="img/logo.png" alt="RentBoat">
+            </a>
+            <button
+                class="header__burger"
+                type="button"
+                aria-label="Открыть меню"
+                aria-controls="mobile-menu"
+                aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="header__nav" id="mobile-menu">
+                <ul class="header__list">
+                    <li>
+                        <a class="header__link" href="about.html">
+                            О нас
+                        </a>
+                    </li>
+                    <li>
+                        <a class="header__link" href="index.html#catalog">
+                            Каталог
+                        </a>
+                    </li>
+                    <li>
+                        <a class="header__link" href="routes.html">
+                            Маршруты
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <a class="button header__button" href="index.html#reguest">
+                Связаться с нами
+            </a>
+        </div>
+    </header>
+    <main class="route-details-page">
+        <div class="container">
+            <section class="route-details">
+                <div class="route-details__info">
+                    <h1>Большой круг<br>по каналам</h1>
+                    <p class="route-details__description">
+                        Центральный круг по Мойке, Фонтанке, Крюкову каналу
+                        и каналу Грибоедова.
+                    </p>
+                    <p class="route-details__price">1 час от 12 000 рублей</p>
+
+                    <div class="route-details__bottom">
+                        <h2>Старт: Большая Морская, 67</h2>
+                        <p>
+                            Большая Морская, 67 → Мойка → Фонтанка →
+                            Крюков канал → канал Грибоедова / Мойка → причал
+                        </p>
+                        <button class="route-details__button" type="button">
+                            Подобрать судно
+                        </button>
+                    </div>
+                </div>
+
+                <div class="route-details__visual">
+                        <img src="img/route1.jpg" alt="Прогулка по каналам Санкт-Петербурга">
+                </div>
+            </section>
+
+            <section class="route-program">
+                <div class="route-program__inner">
+                <h2>Программа</h2>
+                <ol>
+                    <li>Посадка у Большой Морской улицы, 67</li>
+                    <li>Проход по Мойке и Фонтанке к Крюкову каналу</li>
+                    <li>Возвращение через канал Грибоедова и Мойку</li>
+                </ol>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+
+                <div class="footer__column">
+                    <h3>RentBoat</h3>
+                    <p>
+                        Аренда яхт и катеров
+                        в Санкт-Петербурге.
+                    </p>
+                </div>
+
+                <div class="footer__column">
+                    <h3>Навигация</h3>
+                    <a href="about.html">О нас</a>
+                    <a href="index.html#catalog">Каталог</a>
+                    <a href="routes.html">Маршруты</a>
+                </div>
+
+                <div class="footer__column">
+                    <h3>Контакты</h3>
+                    <a href="index.html#reguest">
+                        Оставить заявку
+                    </a>
+                </div>
+
+                <div class="footer__column">
+                    <h3>Социальные сети</h3>
+
+                    <a href="#" aria-label="ВКонтакте">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="2" y="2" width="20" height="20" rx="5" fill="currentColor">
+                            </rect>
+                            <text x="12" y="16" text-anchor="middle" fill="#061a31" font-size="9"
+                                font-weight="bold">ВК</text>
+                        </svg>
+                        ВКонтакте
+                    </a>
+
+                    <a href="#" aria-label="Телеграм">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 3L3 11L10 14L13 21L21 3Z" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linejoin="round">
+                            </path>
+                        </svg>
+                        Телеграм
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="footer__bottom">
+                <p>© 2026 RentBoat</p>
+            </div>
+        </div>
+    </footer>
+    <dialog class="booking-modal" id="booking-dialog">
+
+        <button class="booking-modal__close" type="button" aria-label="Закрыть окно">
+            ×
+        </button>
+        <h2>Сделать заказ</h2>
+        <p class="booking-modal__yacht"></p>
+        <form class="booking-modal__form" method="dialog">
+            <input type="text" name="name" placeholder="Ваше имя" aria-label="Ваше имя" required>
+            <input type="tel" name="phone" placeholder="+7(999)999-99-99" aria-label="Телефон" inputmode="tel"
+                pattern="(\+7|8)[0-9]{10}" title="Введите номер без пробелов: +71234567890" required>
+            <input type="number" name="guests" placeholder="Количество человек" aria-label="Количество человек" min="1"
+                required>
+            <div class="booking-modal__row">
+                <input type="time" name="time" aria-label="Время" required>
+                <input type="date" name="date" aria-label="Дата" required>
+            </div>
+            <button type="submit" class="booking-modal__submit">
+                Отправить
+            </button>
+        </form>
+    </dialog>
+    <dialog id="success-dialog" class="success-modal">
+        <button class="success-modal__close" type="button">&times;</button>
+
+        <div class="success-modal__icon">✓</div>
+
+        <h2>Заявка отправлена!</h2>
+
+        <p>
+            Спасибо за обращение!
+            Мы свяжемся с вами в ближайшее время.
+        </p>
+
+        <button class="success-modal__button" type="button">
+            Отлично
+        </button>
+    </dialog>
+    <script src="js/main.js"></script>
+</body>
+</html>

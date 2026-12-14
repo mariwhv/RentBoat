@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Аренда яхт Rent Boat</title>
+        <link rel="stylesheet" href="css/main.css">
+    </head>
+    <body>
+        <header class="header" id="top">
+            <div class="container header__container">
+                <a class="header__logo" href="index.html">
+                    <img src="img/logo.png" alt="Rent Boat">
+                </a>
+                <button class="header__burger" type="button" aria-label="Открыть меню" aria-controls="mobile-menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav class="header__nav" id="mobile-menu">
+                    <ul class="header__list">
+                        <li>
+                            <a class="header__link" href="about.html">О нас</a>
+                        </li>
+                        <li>
+                            <a class="header__link" href="#catalog">Каталог</a>
+                        </li>
+                        <li>
+                            <a class="header__link" href="routes.html">Маршруты</a>
+                        </li>
+                    </ul>
+                </nav>
+                <a class="button header__button" href="#reguest">
+                    Связаться с нами
+                </a>
+            </div>
+        </header>
+        <main>
+            <section class="hero">
+                <div class="container hero__container">
+                    <h1>Аренда яхт и катеров</h1>
+                    <p>Маршруты по Неве и Финскому заливу</p>
+                    <a class="button hero__button" href="#reguest">Оставить заявку</a>
+                </div>
+            </section>
+            <section class="catalog" id="catalog">
+                <div class="container">
+                    <h2>Каталог судов</h2>
+                    <div class="catalog__list">
+                        <article class="catalog-card">
+                            <a href="boats.html">
+                                <img src="img/boats.jpg" alt="Катер" width="1200" height="800" loading="lazy">
+                                <h3>Катера</h3>
+                            </a>
+                        </article>
+                        <article class="catalog-card">
+                            <a href="yachts.html">
+                                <img src="img/yachts.jpg" alt="Яхта" width="828" height="552" loading="lazy">
+                                <h3>Яхты</h3>
+                            </a>
+                        </article>
+                        <article class="catalog-card">
+                            <a href="ships.html">
+                                <img src="img/ships.jpg" alt="Теплоход" width="828" height="552" loading="lazy">
+                                <h3>Теплоходы</h3>
+                            </a>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <section class="routes" id="routes">
+                <div class="container">
+                    <h2>Маршруты</h2>
+                    <div class="routes__list">
+                        <article class="route-card">
+                            <img src="img/route1.jpg" alt="Первый маршрут">
+                            <div class="route-card__content">
+                                <h3>Большой круг по каналам</h3>
+                                <a href="#">маршрут</a>
+                            </div>
+                        </article>
+                        <article class="route-card">
+                            <img src="img/route2.jpg" alt="Второй маршрут">
+                            <div class="route-card__content">
+                                <h3>Акватория Невы и Исаакиевский собор</h3>
+                                <a href="#">маршрут</a>
+                            </div>
+                        </article>
+                        <article class="route-card">
+                            <img src="img/route3.jpg" alt="Третий маршрут">
+                            <div class="route-card__content">
+                                <h3>ЗСД и Петровский остров</h3>
+                                <a href="#">маршрут</a>
+                            </div>
+                        </article>
+                    </div>
+                    <a class="button routes__button" href="routes.html">все маршруты -></a>
+                </div>
+            </section>
+            <section class="about" id="about">
+                <div class="container">
+                    <div class="about__content">
+                        <div class="about__left">
+                            <h2>О нас</h2>
+                            <div class="about__list">
+                                <div class="about__item">
+                                    <h3>Эстетика отдыха</h3>
+                                    <p>Красота в каждой детали</p>
+                                </div>
+                                <div class="about__item">
+                                    <h3>Свобода на воде</h3>
+                                    <p>Откройте город с другой стороны</p>
+                                </div>
+                                <div class="about__item">
+                                    <h3>Ваш идеальный маршрут</h3>
+                                    <p>Прогулка по вашему настроению</p>
+                                </div>
+                                <div class="about__item">
+                                    <h3>Момент вдвоем</h3>
+                                    <p>Особенная атмосфера на борту</p>
+                                </div>
+                                <div class="about__item">
+                                    <h3>Искусство впечатлений</h3>
+                                    <p>Отдых, который запоминается</p>
+                                </div>
+                                <div class="about__item">
+                                    <h3>Время для себя</h3>
+                                    <p>Оставь суету на берегу</p>
+                                </div>
+                            </div>
+                            <h2 class="about__subtitle">Наши соцсети</h2>
+                            <div class="about__socials">
+                                <a class="button" href="#">ВК</a>
+                                <a class="button" href="#">Телеграм</a>
+                            </div>
+                        </div>
+                        <img class="about__image" src="img/about.jpg" alt="Катер RentBoat с открытой палубой">
+                    </div>
+                </div>
+            </section>
+
+            <section class="reguest" id="reguest">
+                <div class="container">
+                    <div class="reguest__content">
+                        <div class="reguest__intro">
+                            <h2>Оставьте заявку</h2>
+                            <p class="reguest__description">
+                                Подберём яхту или катер для вашего отдыха.
+                            </p>
+                        </div>
+                        <form class="reguest__form" id="request-form">
+                            <div class="reguest__field">
+                                <label for="name" class="reguest__label">Ваше имя</label>
+                                <input type="text" id="name" name="name" placeholder="Введите имя" required>
+                            </div>
+                            <div class="reguest__field">
+                                <label for="phone" class="reguest__label">Телефон</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+7 (999) 999-99-99" required>
+                            </div>
+                            <input type="email" name="email" placeholder="Email" aria-label="Email">
+                            <button class="button hero__button" type="submit">
+                                Оставить заявку
+                            </button>
+                        </form>
+
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer__content">
+
+                    <div class="footer__column">
+                        <h3>RentBoat</h3>
+                        <p>
+                            Аренда яхт и катеров
+                            в Санкт-Петербурге.
+                        </p>
+                    </div>
+
+                    <div class="footer__column">
+                        <h3>Навигация</h3>
+                        <a href="about.html">О нас</a>
+                        <a href="index.html#catalog">Каталог</a>
+                        <a href="routes.html">Маршруты</a>
+                    </div>
+
+                    <div class="footer__column">
+                        <h3>Контакты</h3>
+                        <a href="index.html#reguest">
+                            Оставить заявку
+                        </a>
+                    </div>
+
+                    <div class="footer__column">
+                        <h3>Социальные сети</h3>
+
+                        <a href="#" aria-label="ВКонтакте">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="2" y="2" width="20" height="20" rx="5" fill="currentColor">
+                                </rect>
+                                <text x="12" y="16" text-anchor="middle" fill="#061a31" font-size="9" font-weight="bold">ВК</text>
+                            </svg>
+                            ВКонтакте
+                        </a>
+
+                        <a href="#" aria-label="Телеграм">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M21 3L3 11L10 14L13 21L21 3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+                                </path>
+                            </svg>
+                            Телеграм
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="footer__bottom">
+                    <p>© 2026 RentBoat</p>
+                </div>
+            </div>
+        </footer>
+        <dialog id="success-dialog" class="success-modal">
+            <button class="success-modal__close" type="button">&times;</button>
+
+            <div class="success-modal__icon">✓</div>
+
+            <h2>Заявка отправлена!</h2>
+
+            <p>
+                Спасибо за обращение!
+                Мы свяжемся с вами в ближайшее время.
+            </p>
+
+            <button class="success-modal__button" type="button">
+                Отлично
+            </button>
+        </dialog>
+        <script src="js/main.js"></script>
+    </body>
+</html>
